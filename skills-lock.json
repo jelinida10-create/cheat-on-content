@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "openmotion": {
+      "commit": "3ef0238065bce471f73cb4c5dd831de12ee35a2f",
+      "computedHash": "709559d717511bfed305e205891734c0086e4b10cb7b8fbab86223f3dff6c284",
+      "skillPath": "skills/openmotion/SKILL.md",
+      "source": "nexu-io/openmotion",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
