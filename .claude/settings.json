@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Higgs__generate_image",
+      "mcp__Higgs__jobs_wait",
+      "mcp__Higgs__show_generation_by_ids",
+      "mcp__Higgs__show_characters",
+      "mcp__Higgs__soul_train_wizard",
+      "mcp__Higgs__generate_video",
+      "mcp__Higgs__generate_video_batch",
+      "mcp__Higgs__show_generations",
+      "mcp__Higgs__balance",
+      "mcp__Higgs__show_plans_and_credits",
+      "mcp__Windsor_ai__get_connectors",
+      "mcp__Windsor_ai__get_data",
+      "mcp__Windsor_ai__list_actions",
+      "mcp__Windsor_ai__show_data_report",
+      "mcp__Google_Drive__list_recent_files",
+      "mcp__Google_Drive__read_file_content",
+      "mcp__Google_Drive__search_files",
+      "mcp__Google_Drive__get_file_metadata"
+    ]
+  }
+}
