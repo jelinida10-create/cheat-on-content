@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Higgs__generate_audio",
+      "mcp__Higgs__jobs_wait",
+      "mcp__Tg__entergram_send_media_message"
+    ]
+  }
+}
